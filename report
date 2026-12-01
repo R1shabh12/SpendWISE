@@ -1,0 +1,14 @@
+1. Project overview
+An expense list tells us how much we spent, but it does not always make regular payments
+obvious. SpendWise focuses on identifying repeated payments that may represent
+subscriptions, using a simple rule rather than a machine learning model.
+
+
+2. Objectives
+• Read transactions from a CSV file and group them by merchant.
+• Identify repeated payments with roughly monthly gaps and similar amounts.
+• Estimate a monthly cost from the detected candidates.
+
+
+This project shows how a small set of understandable rules can help make sense of transaction
+data. The output is a starting point for manual review, not a financial decision engine.
